@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="structure" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 31 47-13 15 9-48 14z"/>
+      <path d="m32 41 48-14v21L32 62zM18 31v21l14 10"/>
+      <path d="m42 38 1 19M55 34l1 20M68 30v20M31 49l48-14"/>
+      <path d="m28 61-5 18m37-28-3 25m24-33 4 22"/>
+      <path d="M19 80h62" stroke="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="rails" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 27h66v14H15zM21 55h55v14H21z"/>
+      <path d="M24 41v14m14-14v14m14-14v14m14-14v14m14-14v14"/>
+      <path d="M18 76h62" stroke="#E8BD50"/><path d="M26 69v7m45-7v7"/>
+    </g>
+  </symbol>
+  <symbol id="acdb-single" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="25" y="13" width="46" height="70" rx="5"/>
+      <path d="M33 24h30v11H33zM38 45h20v25H38z"/>
+      <path d="M45 51v12m6-12v12" stroke="#E8BD50"/><circle cx="61" cy="50" r="2" fill="#E8BD50"/>
+      <path d="M44 76h8"/>
+    </g>
+  </symbol>
+  <symbol id="acdb-three" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="15" y="13" width="66" height="70" rx="5"/>
+      <path d="M24 23h48v10H24z"/>
+      <path d="M25 42h12v27H25zM42 42h12v27H42zM59 42h12v27H59z"/>
+      <path d="M31 48v13m17-13v13m17-13v13" stroke="#E8BD50"/><circle cx="31" cy="75" r="2" fill="#E8BD50"/><circle cx="48" cy="75" r="2" fill="#E8BD50"/><circle cx="65" cy="75" r="2" fill="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="fastener" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m28 23 12-9 16 4 5 15-10 12-16-3z"/>
+      <path d="m44 44 31 31m-7-39 14 14-8 8-14-14"/>
+      <path d="m59 61-8 8m16 0-8 8m5-24-8 8" stroke="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="tray" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 30h68v34H14zM14 30l10-10h48l10 10M14 64l10 10h48l10-10"/>
+      <path d="M27 32v30m14-30v30m14-30v30m14-30v30" stroke="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="tie" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 22c-16 0-22 11-22 26s6 26 22 26h28c13 0 21-8 21-20V43c0-13-8-21-21-21H50"/>
+      <path d="M50 22h28v12H50zM42 48h28"/>
+      <path d="m60 44 6 4-6 4m-10-4 6 4-6 4m-10-4 6 4-6 4" stroke="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="end-clamp" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 29h18v14h24V29h18v34H18z"/>
+      <path d="M18 63h60v10H18zM30 43v20m36-20v20"/>
+      <circle cx="48" cy="24" r="5" stroke="#E8BD50"/><path d="M48 18v12"/>
+    </g>
+  </symbol>
+  <symbol id="mid-clamp" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 33h22v12h24V33h22v30H14z"/>
+      <path d="M14 63h68v10H14zM36 45v18m24-18v18"/>
+      <path d="M48 18v17m-7-10 7-7 7 7" stroke="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="wire" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 37h43l19 11-19 11H17z"/>
+      <path d="M17 37v22m43-22v22"/>
+      <path d="M25 43h34M25 49h34M25 55h34" stroke="#E8BD50"/>
+      <path d="m79 48 9-5m-9 11 9 5"/>
+    </g>
+  </symbol>
+  <symbol id="junction-box" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="17" y="19" width="62" height="58" rx="5"/>
+      <path d="M27 30h42v8H27zM29 49h11v16H29zM44 49h11v16H44zM59 49h11v16H59z"/>
+      <path d="M34 43v6m15-6v6m15-6v6" stroke="#E8BD50"/>
+      <circle cx="72" cy="27" r="2" fill="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="mc4" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 42h21l10 7-10 7H12zM84 42H63l-10 7 10 7h21z"/>
+      <path d="M33 38v22m30-22v22M18 42v14m60-14v14"/>
+      <path d="M43 49h10" stroke="#E8BD50"/><path d="M45 44v10m6-10v10" stroke="#E8BD50"/>
+      <path d="M23 56v14m50-14v14"/>
+    </g>
+  </symbol>
+  <symbol id="earthing" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M49 15v55m-9-5 9 15 9-15M21 72h56M29 80h40M38 88h22"/>
+      <path d="m67 17-11 20h12L57 55" stroke="#E8BD50"/>
+    </g>
+  </symbol>
+  <symbol id="protection" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="25" y="14" width="46" height="68" rx="5"/>
+      <path d="M34 24h28v12H34zM40 43h16v23H40z"/>
+      <path d="M47 47v12m0 0 8 4" stroke="#E8BD50"/>
+      <path d="M36 73h24"/>
+    </g>
+  </symbol>
+  <symbol id="bos-accessory" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="31" cy="33" r="14"/><circle cx="31" cy="33" r="5" stroke="#E8BD50"/>
+      <path d="M41 43 63 65l-10 10-22-22M56 19h24v18H56zM61 37v13m7-13v13m7-13v13"/>
+      <path d="M14 68h21v12H14z"/>
+    </g>
+  </symbol>
+  <symbol id="cleaning" viewBox="0 0 96 96">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m19 55 42-11 15 8-43 12zM33 64l43-12v12L33 76z"/>
+      <path d="m43 73-16 15m24-17-10 15m22-20-4 17" stroke="#E8BD50"/>
+      <path d="m67 17 2 9m15-1-7 6M57 25l5 7"/>
+      <circle cx="68" cy="41" r="3" fill="#E8BD50"/>
+    </g>
+  </symbol>
+</svg>
