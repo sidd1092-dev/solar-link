@@ -1,27 +1,20 @@
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const data={
-why:[['One source','Plan your BOS list with a single supplier.'],['Fit for your design','Selection starts from your ratings and site.'],['A direct contact','Speak with our business development manager.']],
-services:[['BOS material supply','Individual items or a complete project list.'],['BOQ review','Send your list and we help spot gaps.'],['Selection support','Guidance on sizes, ratings and compatibility.']],
+why:[['High Quality','Quality products for your solar project.'],['Competitive Prices','Competitive pricing for solar BOS materials.'],['On-Time Delivery','Delivery coordinated to support your project schedule.'],['Expert Support','Get support from our team for your solar requirements.']],
+services:[['Panel Cleaning','Panel cleaning as part of routine solar system maintenance.'],['Inverter Check','Check inverter operation and visible status indicators.'],['Wiring Check','Inspect wiring and connections for visible wear or issues.'],['Earthing Check','Check the condition of earthing components and connections.'],['Lightning Arrester (LA) Check','Check the lightning arrester and its visible connections.']],
 products:[
-['Solar Structures','Your requested brands: JSW, Tata and Apollo, with GI or hot-dip galvanized options. The price list includes 21-foot profiles such as 80x40x2 mm plain and 41x41x2 mm slotted, plus 150x150 mm base plates.','structure'],
-['Rafters and Purlins','Same brands and finishes as the structures. Related listed hardware includes a 40x40 mm purlin grip clamp and 300 mm mini rails: 41x30, 45/28x60 and 49/28x100 mm profiles.','rails'],
-['ACDB and DCDB - Single Phase','Havells and HPCL, as requested. Listed ACDB options include 32A, 1-7 kW enclosures (130x180 mm ECO or wall-mount 130x180, 140x190 and 150x190 mm), six-way red/white or grey boxes, and 63A for 7-13.8 kW.','acdb-single'],
-['ACDB and DCDB - Three Phase','Havells and Lumenx, as requested. Listed ACDB ratings include 32A (7-14 kW), 63A (12-27 kW), 100A (25-41 kW) and 125A (40-55 kW); higher-capacity MCCB metal-box panels are also listed.','acdb-three'],
-['Fasteners','SS M8 Allen bolts in 20, 25 and 40 mm lengths; GI M8 standard/small spring nuts; and M8 U-bolts or J-bolts. SS and hot-dip nut-bolt options are available as requested.','fastener'],
-['Cable Trays','PVC cable trays in 1 m lengths: 30x25, 45x25, 45x45, 45x60 and 60x60 mm.','tray'],
-['Cable Ties','Nylon ties in white and black, 150x3 through 500x5 mm (packs of 100); SS304 uncoated ties are listed in 300, 400 and 450 mm lengths.','tie'],
-['End Clamps','GI end Z clamps in 50, 60 and 75 mm widths, with 30 or 35 mm profiles. Sets with Allen bolt and spring nut are listed; 75 mm double-hole variants are available.','end-clamp'],
-['Mid Clamps','GI middle U clamps in 50, 60 and 75 mm widths, with 30 or 35 mm profiles. Sets with Allen bolt and spring nut are listed; 75 mm double-hole variants are available.','mid-clamp'],
-['Wires','Havells, Polycab and KEI, as requested. Listed cable sizes include 2.5-25 sq mm DC XLPE double-PVC wire and AC copper wire in single-core, twin-flat and 2-/4-core options, with sizes up to 50 sq mm.','wire'],
-['Array Junction Boxes (AJBs)','Listed string configurations include 2-in/1-out through 8-in/1-out, in 600V and 1000V options; fuse, SPD and MCB configurations are available, with 50A/63A options listed for selected models.','junction-box'],
-['MC4 Connectors and Tools','MC4 connectors include 1000V/1500V, 30A variants; T2-T6 multi-input connectors rated up to 50A; 10 mm, 70A connectors; and 20A/30A inline-fuse connectors. Crimping tools cover 2.5-6 sq mm cable.','mc4'],
-['Earthing and Lightning Protection','Copper-bonded lightning arrestors: 14 mm, 0.5/1/2 m, with ABS bases. Earthing rods: 14/16 mm, 1-3 m, with 1-, 2- or 4-hole options; pit covers and 25x3 mm strip insulators are also listed.','earthing'],
-['Electrical Protection Devices','AC SPDs: 320V, single-phase 2P and three-phase 4P. DC SPDs: 600V, 1000V and 1200V, 2P/3P. The list also includes 20A/30A fuses, DC MCBs up to 1000V, AC MCBs and MCCBs up to 600A.','protection'],
-['Electrical BOS Accessories','Copper-tin-coated pin/ring lugs in 4-16 sq mm; ABS/polycarbonate and metal enclosures; 6-25 sq mm terminal connectors; PG-9/11/13.5/25 glands; 4/6/10 sq mm single/twin ferrules; DIN rails and RYB indicators.','bos-accessory'],
-['Cleaning and Solar Equipment','Solar cleaning poles/kits in 3, 4, 6 and 8.2 m lengths, with mop/wiper and motorised options. The list also includes 5-30W all-in-one street lights, 30/50/100W flood lights and 4G solar CCTV with single or dual cameras.','cleaning']],
-capabilities:[['Residential rooftop','Compact material lists for homes.','residential','Photo by E090 · CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:Solar_panels_on_house_roof.jpg'],['Commercial and industrial','BOS supply for larger roofs.','commercial'],['Ground-mounted','Structures, cabling and protection for open sites.','ground']]};
-$$('[data-list]').forEach(el=>el.innerHTML=data[el.dataset.list].map(([t,d,img,credit,creditUrl])=>`<article class="card">${img?el.dataset.list==='products'?`<div class="art product-art"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><use href="assets/product-icons.svg#${img}"></use></svg></div>`:`<div class="art"><img src="assets/${img}.jpg" alt="${t}" loading="lazy" onerror="this.remove()"></div>`:''}<div><h3>${t}</h3><p>${d}</p>${credit?`<small><a href="${creditUrl}" target="_blank" rel="noopener">${credit}</a></small>`:''}</div></article>`).join(''));
+['Solar Structures','Solar mounting structures and related components.','product-structure'],
+['Purlins and Rafters','Structural components for solar mounting systems.','product-purlins'],
+['DC and AC Cables','Cables for DC and AC connections in solar systems.','product-cables'],
+['Earthing Material','Materials for solar system earthing.','product-earthing'],
+['Lightning Arrester (LA)','Lightning protection equipment for solar installations.','product-lightning-arrester'],
+['Chemical Earthing Bag','Chemical earthing material for earthing installations.','product-chemical-earthing'],
+['Cable Trays','Cable trays to route and support solar system wiring.','product-cable-trays'],
+['MC4 Connectors','Connectors for solar panel cable connections.','product-mc4'],
+['ACDB and DCDB','AC and DC distribution boxes for solar systems.','product-acdb-dcdb'],
+['Nuts, Bolts and Fasteners','Fasteners for solar mounting and installation.','product-fasteners']]};
+$$('[data-list]').forEach(el=>el.innerHTML=data[el.dataset.list].map(([t,d,img,credit,creditUrl])=>`<article class="card">${img?el.dataset.list==='products'?`<div class="art product-art"><img src="assets/${img}.png" alt="${t}" loading="lazy"></div>`:`<div class="art"><img src="assets/${img}.jpg" alt="${t}" loading="lazy" onerror="this.remove()"></div>`:''}<div><h3>${t}</h3><p>${d}</p>${credit?`<small><a href="${creditUrl}" target="_blank" rel="noopener">${credit}</a></small>`:''}</div></article>`).join(''));
 
 const nav=$('#nav'),links=$('#links'),menu=$('#menu'),sky=$('#sky');
 const toggle=o=>{links.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
